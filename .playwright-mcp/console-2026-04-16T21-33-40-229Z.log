@@ -1,0 +1,7 @@
+[   -8996ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://www.saucedemo.com/:0
+[   10345ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.saucedemo.com/cart.html:0
+[   13707ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.saucedemo.com/checkout-step-one.html:0
+[   28769ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.saucedemo.com/inventory.html:0
+[  103419ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.saucedemo.com/cart.html:0
+[  111708ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.saucedemo.com/checkout-step-one.html:0
+[  122731ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.saucedemo.com/cart.html:0
